@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitor Henrique – Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER / MENU PRINCIPAL (igual em todas as páginas)
+       Link "Portfólio" marcado como ativo.
+  ============================================== -->
+  <header>
+    <nav class="navbar">
+      <a href="sobre.html" class="nav-logo">VH<span class="dot">.</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="sobre.html"     class="nav-link">Sobre mim</a></li>
+        <li><a href="formacao.html"  class="nav-link">Formação</a></li>
+        <li><a href="portfolio.html" class="nav-link ativo">Portfólio</a></li>
+        <li><a href="contato.html"   class="nav-link">Contato</a></li>
+      </ul>
+
+      <!-- Botão que alterna entre tema escuro e claro (JS controla) -->
+      <button class="btn-tema" id="btn-tema" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Portfólio</h1>
+        <p class="section-sub">
+          Projetos que desenvolvi ao longo da minha jornada.
+          Todos disponíveis publicamente no GitHub.
+        </p>
+
+        <!-- Grade de cards de projetos -->
+        <div class="projetos-grid">
+
+          <!-- Projeto 1 – Treinamento Vue.js -->
+          <article class="card-projeto">
+            <div class="card-topo">
+              <span class="projeto-icone">⚡</span>
+              <!-- Linguagem principal do projeto -->
+              <span class="linguagem">JavaScript / Vue</span>
+            </div>
+            <h2>Treinamento Vue.js</h2>
+            <p>
+              Estudos e exercícios práticos com Vue.js, explorando a criação de
+              componentes reativos, gerenciamento de estado e boas práticas do
+              framework progressivo.
+            </p>
+            <div class="projeto-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Frontend</span>
+            </div>
+            <a
+              href="https://github.com/vit5orgomes/treinamentoVue"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-projeto"
+            >Ver no GitHub →</a>
+          </article>
+
+          <!-- Projeto 2 – Laravel Boleto -->
+          <article class="card-projeto">
+            <div class="card-topo">
+              <span class="projeto-icone">💰</span>
+              <span class="linguagem">PHP / Laravel</span>
+            </div>
+            <h2>Laravel Boleto</h2>
+            <p>
+              Integração de geração de boletos bancários utilizando o framework
+              Laravel. Automação de cobranças com foco em confiabilidade e
+              conformidade com padrões bancários brasileiros.
+            </p>
+            <div class="projeto-tags">
+              <span class="tag">PHP</span>
+              <span class="tag">Laravel</span>
+              <span class="tag">Fintech</span>
+            </div>
+            <a
+              href="https://github.com/vit5orgomes/laravel-boleto"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-projeto"
+            >Ver no GitHub →</a>
+          </article>
+
+          <!-- Projeto 3 – ChatCord -->
+          <article class="card-projeto">
+            <div class="card-topo">
+              <span class="projeto-icone">💬</span>
+              <span class="linguagem">Node.js</span>
+            </div>
+            <h2>ChatCord</h2>
+            <p>
+              Aplicação de chat em tempo real inspirada no Discord. Desenvolvida
+              com Node.js e Socket.IO para comunicação instantânea entre
+              múltiplos usuários em salas distintas.
+            </p>
+            <div class="projeto-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Socket.IO</span>
+              <span class="tag">Real-time</span>
+            </div>
+            <a
+              href="https://github.com/vit5orgomes/chatcord"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-projeto"
+            >Ver no GitHub →</a>
+          </article>
+
+        </div>
+
+        <!-- Call to action para o perfil completo no GitHub -->
+        <div class="github-cta">
+          <p>Quer explorar mais projetos e contribuições?</p>
+          <a
+            href="https://github.com/vit5orgomes"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-github"
+          >🐙 Acessar meu GitHub</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Vitor Henrique Gomes Andrade de Oliveira</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

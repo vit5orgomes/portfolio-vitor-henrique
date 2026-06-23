@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitor Henrique – Sobre mim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER / MENU PRINCIPAL
+       Mesmo menu replicado em todas as páginas.
+       O link ativo recebe a classe "ativo" para
+       destacar a página atual.
+  ============================================== -->
+  <header>
+    <nav class="navbar">
+      <a href="sobre.html" class="nav-logo">VH<span class="dot">.</span></a>
+
+      <!-- Botão hamburguer exibido apenas em telas menores (JS controla) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="sobre.html"     class="nav-link ativo">Sobre mim</a></li>
+        <li><a href="formacao.html"  class="nav-link">Formação</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+        <li><a href="contato.html"   class="nav-link">Contato</a></li>
+      </ul>
+
+      <!-- Botão que alterna entre tema escuro e claro (JS controla) -->
+      <button class="btn-tema" id="btn-tema" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =============================================
+         SEÇÃO – SOBRE MIM
+         Apresentação pessoal, hobbies e interesses.
+    ============================================== -->
+    <section class="section hero">
+      <div class="container">
+
+        <div class="hero-topo">
+          <!-- Avatar com as iniciais do nome -->
+          <div class="avatar">VH</div>
+          <div>
+            <h1 class="hero-nome">Vitor Henrique<br /><span class="highlight">Gomes Andrade de Oliveira</span></h1>
+            <p class="hero-cargo">Desenvolvedor de Software · 15 anos de experiência</p>
+            <p class="hero-local">📍 Socorro – SP</p>
+          </div>
+        </div>
+
+        <div class="sobre-texto">
+          <p>
+            Marido da Aline e pai do Daniel. Trabalho há <strong>15 anos</strong> como
+            desenvolvedor na mesma empresa que me deu a primeira oportunidade. Tudo
+            começou com o <strong>PHP</strong> e, nessa jornada cheia de altos e baixos,
+            nunca parei de evoluir e aprender sobre o mundo da tecnologia.
+          </p>
+          <p>
+            Acredito que a consistência é o caminho: a mesma empresa, a mesma dedicação,
+            o mesmo time do coração — o <strong>São Paulo F.C.</strong> — e a mesma fé.
+            O que mais valorizo na vida é o tempo com minha <strong>família</strong>
+            e o privilégio de servir a <strong>Jeová</strong> ao lado deles.
+          </p>
+        </div>
+
+        <!-- Hobbies e interesses pessoais -->
+        <h2 class="sub-titulo">Interesses &amp; Hobbies</h2>
+        <ul class="hobbies-grid">
+          <li class="hobby-card">
+            <span class="hobby-icon">📚</span>
+            <strong>Leitura</strong>
+            <small>Meta: 10 livros por ano</small>
+          </li>
+          <li class="hobby-card">
+            <span class="hobby-icon">🏃</span>
+            <strong>Corrida</strong>
+            <small>Atividades físicas regulares</small>
+          </li>
+          <li class="hobby-card">
+            <span class="hobby-icon">🎮</span>
+            <strong>Video game</strong>
+            <small>Momento de descanso</small>
+          </li>
+          <li class="hobby-card">
+            <span class="hobby-icon">⚽</span>
+            <strong>São Paulo F.C.</strong>
+            <small>Sofrimento com orgulho</small>
+          </li>
+          <li class="hobby-card">
+            <span class="hobby-icon">👨‍👩‍👦</span>
+            <strong>Família</strong>
+            <small>Prioridade número 1</small>
+          </li>
+          <li class="hobby-card">
+            <span class="hobby-icon">🙏</span>
+            <strong>Fé</strong>
+            <small>Servindo a Jeová</small>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Vitor Henrique Gomes Andrade de Oliveira</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

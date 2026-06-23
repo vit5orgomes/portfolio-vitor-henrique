@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitor Henrique – Formação</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER / MENU PRINCIPAL (igual em todas as páginas)
+       Link "Formação" marcado como ativo.
+  ============================================== -->
+  <header>
+    <nav class="navbar">
+      <a href="sobre.html" class="nav-logo">VH<span class="dot">.</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="sobre.html"     class="nav-link">Sobre mim</a></li>
+        <li><a href="formacao.html"  class="nav-link ativo">Formação</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+        <li><a href="contato.html"   class="nav-link">Contato</a></li>
+      </ul>
+
+      <!-- Botão que alterna entre tema escuro e claro (JS controla) -->
+      <button class="btn-tema" id="btn-tema" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Formação</h1>
+        <p class="section-sub">Minha trajetória educacional e cursos realizados.</p>
+
+        <!-- Timeline de formação acadêmica -->
+        <div class="timeline">
+
+          <!-- Item 1: ADS em andamento (mais recente = destaque) -->
+          <div class="timeline-item destaque">
+            <div class="timeline-icone">🏫</div>
+            <div class="timeline-conteudo">
+              <span class="badge cursando">Em andamento</span>
+              <h2>Análise e Desenvolvimento de Sistemas</h2>
+              <p class="instituicao">UNINTER – Centro Universitário Internacional</p>
+              <p>
+                Graduação tecnológica com foco em desenvolvimento de software,
+                banco de dados, redes e fundamentos da computação.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2: PHP Avançado -->
+          <div class="timeline-item">
+            <div class="timeline-icone">🐘</div>
+            <div class="timeline-conteudo">
+              <span class="badge concluido">Concluído</span>
+              <h2>PHP Avançado</h2>
+              <p class="instituicao">Curso especializado</p>
+              <p>
+                Programação orientada a objetos, padrões de projeto, APIs REST,
+                integração com bancos de dados e desenvolvimento de sistemas web
+                robustos com PHP.
+              </p>
+              <!-- Tags de tecnologias relacionadas -->
+              <div class="tags">
+                <span class="tag">PHP</span>
+                <span class="tag">POO</span>
+                <span class="tag">API REST</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Laravel</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: C# Avançado -->
+          <div class="timeline-item">
+            <div class="timeline-icone">💻</div>
+            <div class="timeline-conteudo">
+              <span class="badge concluido">Concluído</span>
+              <h2>C# Avançado</h2>
+              <p class="instituicao">Curso especializado</p>
+              <p>
+                Desenvolvimento de aplicações desktop e web com C# e .NET.
+                Programação orientada a objetos, padrões de projeto e boas
+                práticas de desenvolvimento.
+              </p>
+              <div class="tags">
+                <span class="tag">C#</span>
+                <span class="tag">.NET</span>
+                <span class="tag">POO</span>
+                <span class="tag">Desktop</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Ensino Médio -->
+          <div class="timeline-item">
+            <div class="timeline-icone">🎓</div>
+            <div class="timeline-conteudo">
+              <span class="badge concluido">Concluído</span>
+              <h2>Ensino Médio</h2>
+              <p class="instituicao">Formação básica completa</p>
+              <p>Conclusão do ensino médio, base para toda a jornada profissional.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Seção de idiomas com barras de progresso visuais -->
+        <div class="idiomas-secao">
+          <h2 class="sub-titulo">Idiomas</h2>
+          <div class="idiomas-lista">
+
+            <div class="idioma-item">
+              <div class="idioma-header">
+                <span>🇧🇷 Português</span>
+                <strong>Nativo</strong>
+              </div>
+              <div class="barra-progresso">
+                <!-- Largura definida inline representa o nível (JS anima ao entrar em tela) -->
+                <div class="barra-fill" data-nivel="100"></div>
+              </div>
+            </div>
+
+            <div class="idioma-item">
+              <div class="idioma-header">
+                <span>🇺🇸 Inglês</span>
+                <strong>Intermediário</strong>
+              </div>
+              <div class="barra-progresso">
+                <div class="barra-fill" data-nivel="50"></div>
+              </div>
+              <small>Leitura técnica e documentação</small>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Habilidades técnicas -->
+        <div class="habilidades-secao">
+          <h2 class="sub-titulo">Habilidades Técnicas</h2>
+          <div class="habilidades-grid">
+            <span class="habilidade">PHP</span>
+            <span class="habilidade">C#</span>
+            <span class="habilidade">JavaScript</span>
+            <span class="habilidade">Vue.js</span>
+            <span class="habilidade">Laravel</span>
+            <span class="habilidade">.NET</span>
+            <span class="habilidade">MySQL</span>
+            <span class="habilidade">Node.js</span>
+            <span class="habilidade">HTML5</span>
+            <span class="habilidade">CSS3</span>
+            <span class="habilidade">Git</span>
+            <span class="habilidade">GitHub</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Vitor Henrique Gomes Andrade de Oliveira</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
